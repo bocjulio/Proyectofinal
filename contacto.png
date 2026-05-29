@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huellitas Felices</title>
+    <link rel="stylesheet" href="Visual.css">
+</head>
+
+<body>
+
+    <!-- ===== ENCABEZADO ===== -->
+    <header class="encabezado">
+
+        <div class="izquierda">
+            <img src="logo.jpeg" alt="Logo Huellitas Felices" class="logo">
+            <h1 class="titulo">Huellitas Felices</h1>
+        </div>
+
+        <nav class="menu">
+            <a href="EsquemaPrincipal.html" class="btn">
+                <img src="inicio.png" alt="Inicio" class="icono"> Inicio
+            </a>
+            <a href="registro.html" class="btn">
+                <img src="registro.png" alt="Registro" class="icono"> Registro
+            </a>
+            <a href="servicios.html" class="btn">
+                <img src="galeria.png" alt="Galería" class="icono"> Galería
+            </a>
+            <a href="contacto.html" class="btn">
+                <img src="contacto.png" alt="Contacto" class="icono"> Contacto
+            </a>
+        </nav>
+
+    </header>
+
+    <!-- ===== REDES SOCIALES ===== -->
+    <div class="redes">
+        <a href="https://www.instagram.com/huellitas.felices23" target="_blank" rel="noopener noreferrer">
+            <img src="Instagram.png" alt="Instagram" class="qr icono-red">
+        </a>
+        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+            <img src="facebook.jpeg" alt="Facebook" class="fb icono-red">
+        </a>
+    </div>
+
+    <form action="mailto:arrriolamario20@gmail.com" method="POST" enctype="text/plain" class="card-escribir">
+
+    <h2>Siguenos en nuestras resdes</h2>
+    <h2> Dejanos un mensaje aqui 🐾</h2>
+
+    <textarea name="mensaje" placeholder="Escribe aquí tu mensaje..." required></textarea>
+
+    <button type="submit" class="btn-enviar">Enviar</button>
+
+</form>
+
+</body>
+</html>
+```

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perrera</title>
+
+    <link rel="stylesheet" href="Visual.css">
+</head>
+
+<body>
+
+<header class="encabezado">
+
+    <div class="izquierda">
+        <img src="logo.jpeg" alt="Logo" class="logo">
+        <h1 class="titulo">Huellitas felices</h1>
+    </div>
+
+    <!-- 🔥 SOLO corregí el nav (estaba roto) -->
+    <nav>
+        <a href="EsquemaPrincipal.html" class="btn">
+            <img src="inicio.png" class="icono"> Inicio
+        </a>
+
+        <a href="registro.html" class="btn">
+            <img src="registro.png" class="icono"> Registro
+        </a>
+
+        <a href="servicios.html" class="btn">
+            <img src="galeria.png" class="icono"> Galeria
+        </a>
+
+        <a href="contacto.html" class="btn">
+            <img src="contacto.png" class="icono"> Contacto
+        </a>
+    </nav>
+
+</header>
+
+<!-- ===== 🔥 SLIDER (AGREGADO) ===== -->
+<div class="slider">
+
+    <div class="slides" id="slides">
+        <img src="perro1.jpeg">
+        <img src="perro2.jpeg">
+        <img src="perro3.jpeg">
+        <img src="perro4.jpeg">
+        <img src="perro5.jpeg">
+        <img src="perro6.jpeg">
+        <img src="perro7.jpeg">
+    </div>
+
+    <button class="btn-slide prev" onclick="mover(-1)">❮</button>
+    <button class="btn-slide next" onclick="mover(1)">❯</button>
+
+</div>
+
+<script>
+
+// Guarda la posición actual del carrusel (empieza en la primera slide)
+let index = 0;
+
+function mover(direccion){
+    // Obtiene el contenedor de todas las slides
+    const slides = document.getElementById("slides");
+    
+    // Cuenta cuántas slides hay en total
+    const total = slides.children.length;
+
+    // Avanza o retrocede según la dirección recibida (+1 o -1)
+    index += direccion;
+
+    // Si se pasa del inicio, salta al final (ciclo infinito)
+    if(index < 0) index = total - 1;
+    
+    // Si se pasa del final, vuelve al inicio (ciclo infinito)
+    if(index >= total) index = 0;
+
+    // Mueve el contenedor horizontalmente según la slide actual
+    // Ej: slide 0 = 0%, slide 1 = -100%, slide 2 = -200%
+    slides.style.transform = "translateX(" + (-index * 100) + "%)";
+}
+
+// Autoplay: avanza una slide cada 3 segundos automáticamente
+setInterval(() => {
+    mover(1);
+}, 3000);
+
+</script>
+
+</body>
+</html>
+
